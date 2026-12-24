@@ -2,9 +2,21 @@
 
 **人间很忙，湖边很静**　　周黑鸭 × 蕉太狼
 
-**v1.1.0 正式版**　·　[**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)
+**v1.1.1 正式版**　·　[**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)
 
 Windows 10 / 11 64 位　·　免费单机　·　无需内测码
+
+备用直下　[国内线路](https://cnb.cool/Mr.J/fish/-/releases/download/v1.1.1/DeskFishingGuy-x64.msi)　·　[GitHub](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.1.1/DeskFishingGuy-x64.msi)
+
+## 圣诞有鱼
+
+**2026 年 12 月 24 日 18:00 至 2027 年 1 月 1 日结束（北京时间）**
+
+钓完三尾教学鱼，去湖畔或北境冰湖找戴小红帽的雪铃鳟。钓到第 1、3、5 尾，分别解锁「雪夜送礼人」套装、「平安铃」浮漂和迷你圣诞树。礼物自动收好，节后也能用。
+
+出钓页点「圣诞有鱼」拆礼物。鱼缸新增免费常驻的「平安夜」和「只看鱼」，用自己的壁纸也能养鱼。
+
+![平安夜，戴小红帽的雪铃鳟从圣诞树下游过](media/christmas111.png)
 
 ![桌面水族馆的日落码头，锦鲤从夕阳下的水面跃起](media/sunset.png)
 
@@ -75,7 +87,7 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 **内测钓到的鱼还在吗？**  
 先退出内测版，保留原存档。在原电脑上用同一个 Windows 用户首次打开正式版，游戏会把有效的内测进度另存为正式档。原存档和相册留在原处。如果出现多份进度，先核对等级、鱼获和金币。点进确认页，还能核对读过的来客故事和藏品数量。
 
-<details><summary>核对安装包 · 55.6 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">7d594ac86c606017e3c2a87faf834d96da45aa4dc0d8a1c78c4509f3b75e6fd6</code></p></details>
+<details><summary>核对安装包 · 59.0 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">7d707ae4c5c1af9227fd8c42506024eddda2fcb5e688e3c7f8a39c67a557cccd</code></p></details>
 
 <details><summary>正式版以后怎么更新？</summary>
 
