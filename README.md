@@ -2,11 +2,27 @@
 
 **人间很忙，湖边很静**　　周黑鸭 × 蕉太狼
 
-**v1.1.1 正式版**　·　[**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)
+**v1.2.0 正式版**　·　[**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)
 
 Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
-备用直下　[国内线路](https://cnb.cool/Mr.J/fish/-/releases/download/v1.1.1/DeskFishingGuy-x64.msi)　·　[GitHub](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.1.1/DeskFishingGuy-x64.msi)
+备用直下　[国内线路](https://cnb.cool/Mr.J/fish/-/releases/download/v1.2.0/DeskFishingGuy-x64.msi)　·　[GitHub](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.2.0/DeskFishingGuy-x64.msi)
+
+## 每日钓赛 · 三分钟一局
+
+完成三尾教学后，打开「日常」里的「每日钓赛」。看看今天什么鱼多，挑一卷线，三分钟里能钓多少？
+
+![夕阳下的黑坑钓鱼赛，开赛前可挑选细线、中线或粗线](media/race120.png)
+
+每天 3 局计分赛，自由练习不限次数。成绩记在本机，赛后可以保存称重单，和朋友比一比。
+
+**把奖杯带回家**　计分赛里钓到金标鱼并完赛，就能把金标奖杯摆进鱼缸。钓到鱼并完赛累计满 1、3、7 天，还能分别收下夜光浮漂、锦鲤风铃和钓场小屋。练习也算。
+
+![赛后称重单上的鱼获、金标加分和可放进鱼缸的奖杯](media/ticket120.png)
+
+**鱼缸布置**　拖动摆件，试试把奖杯摆到水草前面。切换「全缸」或「桌面」，看看鱼游过时的样子。
+
+**遛鱼与音乐**　巨物甩尾、冲刺各有声响，收线时的节奏更清楚。翻看玩法说明，音乐也会接着放。
 
 ## 圣诞有鱼
 
@@ -14,7 +30,7 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
 钓完三尾教学鱼，去湖畔或北境冰湖找戴小红帽的雪铃鳟。钓到第 1、3、5 尾，分别解锁「雪夜送礼人」套装、「平安铃」浮漂和迷你圣诞树。礼物自动收好，节后也能用。
 
-出钓页点「圣诞有鱼」拆礼物。鱼缸新增免费常驻的「平安夜」和「只看鱼」，用自己的壁纸也能养鱼。
+出钓页点「圣诞有鱼」拆礼物。鱼缸里的「平安夜」和「只看鱼」永久免费，用自己的壁纸也能养鱼。
 
 ![平安夜，戴小红帽的雪铃鳟从圣诞树下游过](media/christmas111.png)
 
@@ -58,7 +74,7 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
 ## 等鱼咬钩的时候
 
-**在水底点一盏月亮灯**　打开「鱼缸」里的「造景」，在「典藏」里试摆星月天宫。喜欢再花游戏金币解锁。弦月灯、星穹殿和星轨仪都能单独摆放。
+**在水底点一盏月亮灯**　在鱼缸的「造景」里打开「摆件册」，选「典藏」试摆星月天宫。喜欢再花游戏金币解锁。弦月灯、星穹殿和星轨仪都能单独摆放。
 
 <img src="media/stars.png" width="720" alt="鱼缸里的星月天宫和配套的镇湖纪录牌" />
 
@@ -82,12 +98,12 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
 ## 开钓之前
 
-两条线路提供同一份安装包，选一条即可。下载页按北京时间统计每日发放次数和下载渠道。
+各入口提供同一份安装包，任选一个即可。主入口和 GitHub 备用按北京时间统计每日下载发放次数和渠道，直下链接不计入。
 
 **内测钓到的鱼还在吗？**  
 先退出内测版，保留原存档。在原电脑上用同一个 Windows 用户首次打开正式版，游戏会把有效的内测进度另存为正式档。原存档和相册留在原处。如果出现多份进度，先核对等级、鱼获和金币。点进确认页，还能核对读过的来客故事和藏品数量。
 
-<details><summary>核对安装包 · 59.0 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">7d707ae4c5c1af9227fd8c42506024eddda2fcb5e688e3c7f8a39c67a557cccd</code></p></details>
+<details><summary>核对安装包 · 61.8 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">2ca32aeff61adeafdf6b1242aafb7afd6485fa6c6075c08a98654305a7f15ccb</code></p></details>
 
 <details><summary>正式版以后怎么更新？</summary>
 
@@ -103,14 +119,14 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
 </details>
 
-**以前玩过，还要学一遍吗？**  
+**从内测版过来，还要学一遍吗？**  
 要。第一次进入正式版，大家都会跟着提示钓三尾鱼。老钓友用原来的装备，三尾都算进鱼获。教学期间，剩余窝料和撒币效果会保留，第四竿接着用。
 
 **怎么安装？**  
 用 Windows 10 / 11 的 64 位电脑打开本页，下载安装包。双击运行，选好安装位置。安装时可以取消开机启动。游戏免费，不用输入内测码。
 
 **断网也能钓吗？**  
-钓鱼、养鱼和保存进度都能离线进行。漂流瓶、信箱和检查更新需要联网，具体开放时间以游戏内通知为准。
+钓鱼、养鱼、每日钓赛和保存进度都能离线进行。漂流瓶、信箱和检查更新需要联网，具体开放时间以游戏内通知为准。
 
 ![极光雪夜，锦鲤小满和鱼群在桌面水族馆里游动](media/aurora.png)
 
