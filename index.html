@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#151e39">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="人间很忙，湖边很静。《钓鱼的上班佬》是一款免费的 Windows 桌面像素钓鱼游戏。参加三分钟的每日钓赛，把奖杯和喜欢的鱼一起放进桌面鱼缸。">
+<meta name="description" content="人间很忙，湖边很静。《钓鱼的上班佬》是一款免费的 Windows 桌面像素钓鱼游戏。在黑坑钓上三分钟，或者回到桌面鱼缸，看小鱼在荷叶下乘凉。">
 <title>钓鱼的上班佬 · 人间很忙，湖边很静</title>
 <link rel="icon" type="image/png" href="media/brand.png">
 <style>
@@ -108,20 +108,26 @@ footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px
 @media(max-width:980px){#race{grid-template-columns:1fr;max-width:670px;margin:auto}nav>a[href="#memories"]{display:none}}
 @media(max-width:820px){nav>a[href="#shore"]{display:none}}
 @media(max-width:700px){#race{padding-top:32px}.race-choice button{padding:9px 15px}.direct a{padding-inline:6px}}
+#pond{display:grid;grid-template-columns:39fr 61fr;align-items:center;gap:clamp(24px,4vw,50px);padding:clamp(32px,5vw,64px) 0;border-bottom:1px solid var(--rule)}
+#pond a{display:block;cursor:zoom-in}
+#pond img{width:100%;height:auto;clip-path:var(--cut)}
+#pond .lead+.lead{margin-top:12px}
+#pond .hint{font-size:15px;color:var(--mint);margin-top:15px}
+@media(max-width:980px){#pond{grid-template-columns:1fr;max-width:670px;margin:auto}}
 </style>
 </head>
 <body>
 <main>
 <section class="hero" id="top" aria-label="钓鱼的上班佬">
-<img class="scene" src="media/sunset.png" width="2560" height="1440" alt="桌面水族馆的日落码头，锦鲤跃出湖面" fetchpriority="high">
+<img class="scene" src="media/sunset.png" width="2560" height="1440" alt="桌面水族馆的落日码头，锦鲤跃出湖面" fetchpriority="high">
 <img class="scene" id="aurora" src="media/aurora.png" width="2560" height="1440" alt="极光下，锦鲤小满在木屋前的湖里游动" aria-hidden="true" fetchpriority="low">
 <header>
 <div class="by"><img width="48" height="48" src="media/brand.png" alt="">周黑鸭 × 蕉太狼</div>
 <nav aria-label="页面导航">
-<a href="#race">每日钓赛</a><a href="#play">实机画面</a><a href="#shore">鱼缸与来客</a><a href="#memories">纪念卡</a><a href="#help">安装说明</a>
+<a href="#race">黑坑模式</a><a href="#play">实机画面</a><a href="#shore">鱼缸与来客</a><a href="#memories">纪念卡</a><a href="#help">安装说明</a>
 <div class="moods" role="group" aria-label="切换水族馆背景">
-<button type="button" aria-pressed="true" aria-label="日落码头"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M8 0h2v3H8zM8 15h2v3H8zM0 8h3v2H0zM15 8h3v2h-3zM2 2h2v2H2zM14 2h2v2h-2zM2 14h2v2H2zM14 14h2v2h-2zM7 5h4v1h1v1h1v4h-1v1h-1v1H7v-1H6v-1H5V7h1V6h1z"/></svg>日落</button>
-<button type="button" aria-pressed="false" aria-label="极光雪夜"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M7 1h2v2H7v5h1v2h2v1h5V9h2v3h-1v2h-2v2h-3v1H7v-1H5v-1H3v-2H2v-2H1V7h1V5h1V3h2V2h2zM13 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/></svg>极光</button>
+<button type="button" aria-pressed="true" aria-label="落日码头"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M8 0h2v3H8zM8 15h2v3H8zM0 8h3v2H0zM15 8h3v2h-3zM2 2h2v2H2zM14 2h2v2h-2zM2 14h2v2H2zM14 14h2v2h-2zM7 5h4v1h1v1h1v4h-1v1h-1v1H7v-1H6v-1H5V7h1V6h1z"/></svg>日落</button>
+<button type="button" aria-pressed="false" aria-label="极光浮冰"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M7 1h2v2H7v5h1v2h2v1h5V9h2v3h-1v2h-2v2h-3v1H7v-1H5v-1H3v-2H2v-2H1V7h1V5h1V3h2V2h2zM13 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/></svg>极光</button>
 </div>
 </nav>
 </header>
@@ -131,27 +137,35 @@ footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px
 <a class="action go" href="https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish" rel="noreferrer">下载 Windows 版</a>
 <a class="action wait" href="https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github" rel="noreferrer">GitHub 备用</a>
 </div>
-<p class="meta"><b>v1.2.0 正式版</b><i></i><span>免费单机</span><i></i><span>无需内测码</span><i></i><span>Windows 10 / 11 64 位</span></p>
+<p class="meta"><b>v1.2.1 正式版</b><i></i><span>免费单机</span><i></i><span>无需内测码</span><i></i><span>Windows 10 / 11 64 位</span></p>
 </div>
 </section>
 <div class="wrap">
-<p class="direct">备用直下　<a href="https://cnb.cool/Mr.J/fish/-/releases/download/v1.2.0/DeskFishingGuy-x64.msi" rel="noreferrer">国内线路</a>　·　<a href="https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.2.0/DeskFishingGuy-x64.msi" rel="noreferrer">GitHub</a></p>
+<p class="direct">备用直下　<a href="https://cnb.cool/Mr.J/fish/-/releases/download/v1.2.1/DeskFishingGuy-x64.msi" rel="noreferrer">国内线路</a>　·　<a href="https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.2.1/DeskFishingGuy-x64.msi" rel="noreferrer">GitHub</a></p>
+<section id="pond" aria-labelledby="pond-title">
+<div><p class="tag">v1.2.1 · 桌面鱼缸</p>
+<h2 id="pond-title">鱼躲哪儿去了？</h2>
+<p class="lead">在「桌面鱼缸」换上「小荷初晴」，看鱼钻到荷叶下乘凉。水底放一块沉木，给它留点躲藏的地方。</p>
+<p class="lead">在「鱼群设置」打开「觅食与戏水」，换上「富士春樱」等它追花瓣，或挑个雨天看它碰雨滴。</p>
+<p class="hint">信任达到 50 后，吃饱的鱼还会游过来跟你打招呼。</p></div>
+<a href="media/lotus121.png" target="_blank" rel="noopener"><img src="media/lotus121.png" width="1100" height="650" loading="lazy" alt="小荷初晴，锦鲤和同伴游过荷叶下的阴凉处"></a>
+</section>
 <section id="race" aria-labelledby="race-title">
-<div><p class="tag">新模式 · 每日钓赛</p>
+<div><p class="tag">出钓 · 黑坑模式</p>
 <h2 id="race-title">三分钟，能钓多少？</h2>
-<p class="lead">钓完三尾教学鱼，打开<strong>「日常」里的「每日钓赛」</strong>。选好鱼线，试试今天的手气。</p>
-<p class="lead">每天 3 局计分赛，自由练习不限次数。成绩记在本机，赛后可以保存称重单，和朋友比一比。</p>
+<p class="lead">完成三尾教学后，在「出钓」右上角选<strong>「黑坑模式」</strong>。挑一卷线，看看三分钟里能钓多少。开着窗口比赛，桌面鱼缸里的鱼也会接着游。</p>
+<p class="lead">每天 3 局计分赛，取当天最高分。自由练习不限次数。成绩记在本机，赛后可以保存称重单，和朋友比一比。</p>
 <p class="lead">计分赛里钓到金标鱼并完赛，就能把金标奖杯摆进鱼缸。</p>
 <p class="hint">钓到鱼并完赛累计满 1、3、7 天，还能分别收下夜光浮漂、锦鲤风铃和钓场小屋。练习也算。</p></div>
 <div class="race-shot">
-<a href="media/race120.png" target="_blank" rel="noopener"><img src="media/race120.png" width="1920" height="1080" loading="lazy" alt="夕阳下的黑坑钓鱼赛，开赛前可挑选细线、中线或粗线"></a>
-<a href="media/ticket120.png" target="_blank" rel="noopener" hidden><img src="media/ticket120.png" width="1920" height="1080" loading="lazy" alt="赛后称重单上的鱼获、金标加分和可放进鱼缸的奖杯"></a>
-<div class="race-choice" role="group" aria-label="切换每日钓赛画面"><button type="button" aria-pressed="true">夕阳钓场</button><button type="button" aria-pressed="false">赛后称重单</button></div>
+<a href="media/race121.png" target="_blank" rel="noopener"><img src="media/race121.png" width="1088" height="612" loading="lazy" alt="夕阳钓场的黑坑模式，可选细线、中线或粗线"></a>
+<a href="media/practice121.png" target="_blank" rel="noopener" hidden><img src="media/practice121.png" width="1088" height="612" loading="lazy" alt="黑坑自由练习，移动鼠标让白针留在青色区"></a>
+<div class="race-choice" role="group" aria-label="切换黑坑模式画面"><button type="button" aria-pressed="true">夕阳钓场</button><button type="button" aria-pressed="false">练习遛鱼</button></div>
 </div></section>
 <section id="christmas111" aria-labelledby="winter-title">
 <div class="winter-copy"><p class="tag">限时活动 · 12.24 — 01.01</p>
 <h2 id="winter-title">圣诞有鱼</h2>
-<p class="lead">钓完三尾教学鱼，去湖畔或北境冰湖找戴小红帽的雪铃鳟。钓到第 1、3、5 尾，分别解锁「雪夜送礼人」套装、「平安铃」浮漂和迷你圣诞树。礼物自动收好，节后也能用。</p><p class="lead">出钓页点「圣诞有鱼」拆礼物。鱼缸里的「平安夜」和「只看鱼」永久免费，用自己的壁纸也能养鱼。</p>
+<p class="lead">钓完三尾教学鱼，去湖畔或北境冰湖找戴小红帽的雪铃鳟。钓到第 1、3、5 尾，分别解锁「雪夜送礼人」套装、「平安铃」浮漂和迷你圣诞树。礼物自动收好，节后也能用。</p><p class="lead">打开「邮局」的「活动」，点「圣诞有鱼」拆礼物。鱼缸里的「平安夜」和「只看鱼」永久免费，用自己的壁纸也能养鱼。</p>
 <p class="winter-time">2026 年 12 月 24 日 18:00 至 2027 年 1 月 1 日结束（北京时间）</p>
 </div>
 <img src="media/christmas111.png" width="1280" height="720" alt="平安夜，戴小红帽的雪铃鳟从圣诞树下游过" loading="lazy">
@@ -161,15 +175,15 @@ footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px
 <div class="tag"><svg viewBox="0 0 22 22" height="22" aria-hidden="true"><path d="M10 0h2v5h-2zm0 14h2v3h-2zM0 16h7v2H0zm15 0h7v2h-7zM5 20h12v2H5z"/><path fill="#ff886a" d="M8 5h6v2h2v3H6V7h2z"/><path fill="#fff6dc" d="M6 10h10v2h-2v2H8v-2H6z"/></svg>实机画面</div>
 <h2 id="start-title">先钓上三尾鱼</h2>
 <p class="lead">把小窗放在桌面一角，等浮漂给你信号。第一次开钓，跟着提示钓三尾，慢慢找到手感。</p>
-<p class="lead" style="margin-top:12px">巨物甩尾、冲刺各有声响，收线时的节奏更清楚。翻看玩法说明，音乐也会接着放。</p>
+<p class="lead" style="margin-top:12px">拖动右下角，就能调整菜单大小。在「邮局」可以只看未读，或按收信时间排序。</p>
 <div class="selectors" role="group" aria-label="选择实机画面">
 <button type="button" class="pick" aria-pressed="true" data-info="浮漂轻轻点两下，别急。等它沉进金环，再点一下提竿。"><span>01</span>看漂</button>
 <button type="button" class="pick" aria-pressed="false" data-info="鼠标就是竿尖。线紧了就靠近鱼，线松了就拉开一点，尽量让白线留在绿框里。"><span>02</span>遛鱼</button>
-<button type="button" class="pick" aria-pressed="false" data-info="挑一尾喜欢的鱼放进鱼缸。给它起个小名，摸摸它，再喂上一口。"><span>03</span>养鱼</button>
-<button type="button" class="pick" aria-pressed="false" data-info="北境冰湖找白斑狗鱼，河口码头找花鲈。想钓巨青？带上 12 级竿和 8.0 号线，去雾岭水库。"><span>04</span>换钓场</button>
-<button type="button" class="pick" aria-pressed="false" data-info="在「日常」里打开「钓鱼手账」，翻到「本周手账」。三件事任选两件，做完自动盖章。"><span>05</span>盖周章</button>
-<button type="button" class="pick" aria-pressed="false" data-info="完成教学、累计钓到 8 尾后，去「日常」看本周巡钓。在指定钓场钓到一种就能留印，同一周钓齐两种得金印。"><span>06</span>巡钓</button>
-<button type="button" class="pick" aria-pressed="false" data-info="在巡钓页点「查看钓法」，看该去哪儿、用几号线。确认追钓，下一竿就去找它。"><span>07</span>追钓</button>
+<button type="button" class="pick" aria-pressed="false" data-info="打开「鱼缸」，点「选鱼」。挑一尾喜欢的鱼放进来，起个小名，摸摸它，再喂上一口。"><span>03</span>养鱼</button>
+<button type="button" class="pick" aria-pressed="false" data-info="在「出钓」右上角选择黑坑模式。想换个地方慢慢钓，就点左下方的「换钓场」。"><span>04</span>出钓</button>
+<button type="button" class="pick" aria-pressed="false" data-info="去北境冰湖找白斑狗鱼，河口码头找花鲈。想钓巨青？带上 12 级竿和 8.0 号线，去雾岭水库。"><span>05</span>换钓场</button>
+<button type="button" class="pick" aria-pressed="false" data-info="在「日常」的「本周目标」完成两项得周章。完成教学、累计钓到 8 尾后，点「本周钓场」，每周追钓两种鱼，钓齐得金印。"><span>06</span>盖章</button>
+<button type="button" class="pick" aria-pressed="false" data-info="在「本周钓场」点目标鱼旁的「去追钓」，看该去哪儿、用几号线。确认追钓，下一竿就去找它。"><span>07</span>追钓</button>
 <button type="button" class="pick" aria-pressed="false" data-info="去「鱼缸」的「花色册」看收藏挑战。想拿重量金标，就挑一条快达标的鱼去追钓。也可以慢慢找它的异色和典藏花纹。"><span>08</span>冲纪录</button>
 </div>
 </div>
@@ -177,10 +191,10 @@ footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px
 <div class="shot">
 <a href="media/cast.png" target="_blank" rel="noopener"><img loading="lazy" src="media/cast.png" alt="小窗里钓手坐在栈桥上，浮漂周围亮起金环" width="720" height="440"></a>
 <a href="media/fight.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/fight.png" alt="鼠标控竿，将鱼线张力保持在绿框内" width="1440" height="810"></a>
-<a href="media/tank.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/tank.png" alt="刚放入缸的鲫鱼等着吃红虫" width="1168" height="796"></a>
-<a href="media/maps.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/maps.png" alt="六处钓场、各地足迹和雾岭水库的巨青装备要求" width="1168" height="796"></a>
-<a href="media/week.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/week.png" alt="本周手账的三项目标、周章与称号" width="1168" height="796"></a>
-<a href="media/weekly-trip.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/weekly-trip.png" alt="北境冰湖巡钓，已钓到池沼公鱼，还差白斑狗鱼" width="1168" height="796"></a>
+<a href="media/tank121.png" target="_blank" rel="noopener" hidden><img src="media/tank121.png" width="720" height="491" loading="lazy" alt="鱼缸和底部的管理、造景、选鱼与桌面鱼缸入口"></a>
+<a href="media/home121.png" target="_blank" rel="noopener" hidden><img src="media/home121.png" width="720" height="491" loading="lazy" alt="出钓页的自由垂钓和黑坑模式，右下角可调整菜单大小"></a>
+<a href="media/maps121.png" target="_blank" rel="noopener" hidden><img src="media/maps121.png" width="720" height="491" loading="lazy" alt="选择钓场，查看当地已钓鱼种和未解锁的水域"></a>
+<a href="media/week121.png" target="_blank" rel="noopener" hidden><img src="media/week121.png" width="720" height="491" loading="lazy" alt="日常里的本周钓场与本周目标，完成两项就能盖章"></a>
 <a href="media/chase.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/chase.png" alt="池沼公鱼的追钓方案，含北境冰湖、鱼线和预计遇见率" width="1168" height="796"></a>
 <a href="media/records.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/records.png" alt="重量挑战对照每种鱼的个人最重和下一档目标" width="1168" height="796"></a>
 </div>
@@ -190,7 +204,8 @@ footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px
 <section class="memories" id="shore" aria-labelledby="shore-title">
 <div class="tag"><svg viewBox="0 0 22 22" height="22" aria-hidden="true"><path d="M1 14h20l-3 4H4zM10 2h2v11h-2zM1 19h20v2H1z"/><path fill="#ffdd97" d="M13 3h2v2h2v2h2v2h2v3h-8zM9 5H7v2H5v2H3v3h6z"/></svg>鱼缸与来客</div>
 <h2 id="shore-title">等鱼咬钩的时候</h2>
-<div class="prints"><article><a href="media/stars.png" target="_blank" rel="noopener"><img src="media/stars.png" alt="鱼缸里的星月天宫和配套的镇湖纪录牌" loading="lazy" width="1168" height="796"></a><h3>在水底点一盏月亮灯</h3><p>在鱼缸的「造景」里打开「摆件册」，选「典藏」试摆星月天宫。喜欢再花游戏金币解锁。拖动摆件，试试把奖杯摆到水草前面。切换「全缸」或「桌面」，看看鱼游过时的样子。</p></article>
+<p class="lead" style="margin:0 0 24px">摸鱼电台的 12 首曲子都能点播了。在「节日与新曲」里，能找到《铃儿响叮当》和《灯熄了，鱼还醒着》。</p>
+<div class="prints"><article><a href="media/stars.png" target="_blank" rel="noopener"><img src="media/stars.png" alt="鱼缸里的星月天宫和配套的镇湖纪录牌" loading="lazy" width="1168" height="796"></a><h3>在水底点一盏月亮灯</h3><p>打开「鱼缸」的「造景」，点「典藏」试摆星月天宫。喜欢再花游戏金币解锁。拖动摆件，试试把奖杯摆到水草前面。切换「全缸」或「桌面」，看看鱼游过时的样子。</p></article>
 <article><a href="media/visitors.png" target="_blank" rel="noopener"><img src="media/visitors.png" alt="来客簿中的阿力士、鱼蛋、蕉太狼和周黑鸭" loading="lazy" width="1168" height="796"></a><h3>听听过路钓友的故事</h3><p>小窗里有船靠近时，点船跟来客聊两句。没空就先钓鱼，等收竿了，再去「出钓」找他。想换个回答？到「来客簿」里翻翻。</p></article></div></section>
 <section class="memories" id="memories" aria-labelledby="card-title">
 <div class="tag"><svg viewBox="0 0 22 22" height="22" aria-hidden="true"><path fill="#ffdd97" d="M2 3h18v15H2zm2 2v11h14V5z" fill-rule="evenodd"/><path d="M5 14v-2h2v-2h2V8h2v2h2v2h2v2zM14 7h2v2h-2z"/></svg>实机纪念卡</div>
@@ -204,13 +219,13 @@ footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px
 <h2 id="help-title">开钓之前</h2></div>
 <div>
 <details open><summary>内测钓到的鱼还在吗？</summary><p>先退出内测版，保留原存档。在原电脑上用同一个 Windows 用户首次打开正式版，游戏会把有效的内测进度另存为正式档。原存档和相册留在原处。如果出现多份进度，先核对等级、鱼获和金币。点进确认页，还能核对读过的来客故事和藏品数量。</p></details>
-<details><summary>核对安装包 · 61.8 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">2ca32aeff61adeafdf6b1242aafb7afd6485fa6c6075c08a98654305a7f15ccb</code></p></details>
+<details><summary>核对安装包 · 61.9 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">d35aca6d7acc56efa5f38a2bb3b51b47e522700db3685b35daf25e09df7f9b89</code></p></details>
 
-<details><summary>正式版以后怎么更新？</summary><p>打开「湖畔信箱」，选「更新」，点「检查更新」。有新版本时，按提示下载补丁。找不到原安装包时，选「下载完整包」。</p></details>
-<details><summary>内测版怎么更新？</summary><p>内测结束页有「检查更新」时，先点一下。如果有补丁，点「下载补丁」，完成后点「打开文件夹」。退出游戏，再按提示安装。</p><p>旧版打不开、没找到更新，或找不到原安装包？点本页的「下载 Windows 版」获取完整安装包。退出游戏，保留原文件和存档。看到「升级到正式版」时，选它就好。</p></details>
+<details><summary>正式版以后怎么更新？</summary><p>从 v1.2.0 升级，打开「湖畔信箱」里的「更新」，点「检查更新」。保留原安装包，通常只需下载约 3.04 MiB 的补丁。找不到原安装包时，选「下载完整包」。升级后，检查更新的入口在「邮局」的「版本更新」里。</p></details>
+<details><summary>内测版怎么更新？</summary><p>内测结束页有「检查更新」时，先点一下。如果有补丁，点「下载补丁」，完成后点「打开文件夹」。退出游戏，再按提示安装。</p><p>旧版打不开、没找到更新，或找不到原安装包？点本页顶部的下载按钮，获取完整安装包。退出游戏，保留原文件和存档。看到「升级到正式版」时，选它就好。</p></details>
 <details><summary>从内测版过来，还要学一遍吗？</summary><p>要。第一次进入正式版，大家都会跟着提示钓三尾鱼。老钓友用原来的装备，三尾都算进鱼获。教学期间，剩余窝料和撒币效果会保留，第四竿接着用。</p></details>
 <details><summary>怎么安装？</summary><p>用 Windows 10 / 11 的 64 位电脑打开本页，下载安装包。双击运行，选好安装位置。安装时可以取消开机启动。游戏免费，不用输入内测码。</p><p>各入口提供同一份安装包，任选一个即可。主入口和 GitHub 备用按北京时间统计每日下载发放次数和渠道，直下链接不计入。</p></details>
-<details><summary>断网也能钓吗？</summary><p>钓鱼、养鱼、每日钓赛和保存进度都能离线进行。漂流瓶、信箱和检查更新需要联网，具体开放时间以游戏内通知为准。</p></details>
+<details><summary>断网也能钓吗？</summary><p>钓鱼、养鱼、黑坑模式和保存进度都能离线进行。漂流瓶、收发信和检查更新需要联网，具体开放时间以游戏内通知为准。</p></details>
 </div>
 </section>
 <footer><span>周黑鸭 × 蕉太狼</span><a href="#top">回到湖面　↑</a></footer>
