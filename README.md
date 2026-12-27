@@ -2,11 +2,25 @@
 
 **人间很忙，湖边很静**　　周黑鸭 × 蕉太狼
 
-**v1.2.1 正式版**　·　[**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)
+**v1.2.2 正式版**　·　[**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)
 
 Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
-备用直下　[国内线路](https://cnb.cool/Mr.J/fish/-/releases/download/v1.2.1/DeskFishingGuy-x64.msi)　·　[GitHub](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.2.1/DeskFishingGuy-x64.msi)
+备用直下　[国内线路](https://cnb.cool/Mr.J/fish/-/releases/download/v1.2.2/DeskFishingGuy-x64.msi)　·　[GitHub](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.2.2/DeskFishingGuy-x64.msi)
+
+## 给鱼缸拍张合照
+
+**给鱼缸留个影**　打开「鱼缸 → 拍照」，等它们游到一起，拍一张全家福。拿到鱼蛋的口袋相机后，还能抓拍鱼儿在摆件边歇脚的瞬间。喜欢就点「保存照片」，自动抓拍只暂存本次游戏里最近的一张。
+
+<img src="media/camera122.png" width="48%" alt="鱼缸留影，手动拍摄" /> <img src="media/decor122.png" width="48%" alt="鱼缸造景，修剪苦草" />
+
+**重新造景**　调大小、镜像、锁定位置，两件摆件还能一起挪。试试把苦草剪短，给鱼儿腾出一块空地。
+
+**翻翻图鉴**　常用入口收到左侧。打开「鱼获 → 水族图鉴」，翻看每种鱼的习性、钓获记录和收藏进度。去「日常 → 湖上来客」还能回看老朋友的来访。
+
+<img src="media/atlas122.png" width="48%" alt="水族图鉴，鲫鱼的习性和记录" />
+
+*开发版实拍，联网后侧栏显示邮局。*
 
 ## 鱼躲哪儿去了？
 
@@ -20,7 +34,7 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 
 **菜单与邮局**　拖动右下角，就能调整菜单大小。在「邮局」可以只看未读，或按收信时间排序。
 
-<img src="media/home121.png" width="720" alt="出钓页的自由垂钓和黑坑模式，右下角可调整菜单大小" />
+<img src="media/home122.png" width="720" alt="出钓页的黑坑模式和换钓场入口，左侧可切换页面" />
 
 ## 黑坑模式 · 三分钟一局
 
@@ -113,11 +127,12 @@ Windows 10 / 11 64 位　·　免费单机　·　无需内测码
 **内测钓到的鱼还在吗？**  
 先退出内测版，保留原存档。在原电脑上用同一个 Windows 用户首次打开正式版，游戏会把有效的内测进度另存为正式档。原存档和相册留在原处。如果出现多份进度，先核对等级、鱼获和金币。点进确认页，还能核对读过的来客故事和藏品数量。
 
-<details><summary>核对安装包 · 61.9 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">d35aca6d7acc56efa5f38a2bb3b51b47e522700db3685b35daf25e09df7f9b89</code></p></details>
+<details><summary>会记录我的游玩吗？</summary><p>「设置 → 关于与反馈 → 游玩统计」默认关闭。自愿开启后按天发送随机编号、日期、版本、游玩与挂机时长及钓鱼、参赛、鱼缸互动次数，帮助我们了解回访情况。可随时关闭，已发送的记录会保留。该统计不含昵称、信件和存档。</p></details>
+<details><summary>核对安装包 · 62.3 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">b288573bf6d1d180bb252a692536a991ecb174e4f55ea90d43656c55cd926b77</code></p></details>
 
 <details><summary>正式版以后怎么更新？</summary>
 
-<p>从 v1.2.0 升级，打开「湖畔信箱」里的「更新」，点「检查更新」。保留原安装包，通常只需下载约 3.04 MiB 的补丁。找不到原安装包时，选「下载完整包」。升级后，检查更新的入口在「邮局」的「版本更新」里。</p>
+<p>从 v1.2.1 升级，请在「邮局 → 版本更新」检查更新，保留原安装包。更早的正式版可依次更新。找不到原安装包或打不开旧版时，先退出游戏，保留存档，下载本页完整安装包升级。</p>
 
 </details>
 
