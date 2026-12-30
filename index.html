@@ -3,259 +3,169 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#151e39">
+<meta name="theme-color" content="#09283c">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="人间很忙，湖边很静。《钓鱼的上班佬》是一款免费的 Windows 桌面像素钓鱼游戏。在黑坑钓上三分钟，或者回到桌面鱼缸，看小鱼在荷叶下乘凉。">
-<title>钓鱼的上班佬 · 人间很忙，湖边很静</title>
+<meta name="description" content="《钓鱼的上班佬》是一款免费的 Windows 桌面像素钓鱼游戏。2.0 首次出海，开船找鱼，看鱼试饵，把留养的海鱼带回电脑桌面。">
+<title>钓鱼的上班佬 · 2.0 首次出海</title>
 <link rel="icon" type="image/png" href="media/brand.png">
 <style>
-:root{color-scheme:dark;--paper:#fff6e1;--mint:#80e7c9;--gold:#ffdf96;--hint:#b2ccdb;--night:#091c2d;--rule:#29475a;--edge:clamp(22px,5.6vw,98px);--cut:polygon(0 8px,4px 8px,4px 4px,8px 4px,8px 0,calc(100% - 8px) 0,calc(100% - 8px) 4px,calc(100% - 4px) 4px,calc(100% - 4px) 8px,100% 8px,100% calc(100% - 8px),calc(100% - 4px) calc(100% - 8px),calc(100% - 4px) calc(100% - 4px),calc(100% - 8px) calc(100% - 4px),calc(100% - 8px) 100%,8px 100%,8px calc(100% - 4px),4px calc(100% - 4px),4px calc(100% - 8px),0 calc(100% - 8px))}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body,h1,h2,p,figure,button{margin:0}body{background:var(--night);color:var(--paper);font:16px/1.75 system-ui,"PingFang SC","Microsoft YaHei UI",sans-serif;-webkit-font-smoothing:antialiased}
-a,button,summary{touch-action:manipulation;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}button{padding:0;font:inherit;border:0;background:none}a,button:not(:disabled),summary{cursor:pointer}button:disabled{opacity:1;cursor:not-allowed}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px}img,svg{display:block}svg{flex:none;fill:currentColor;shape-rendering:crispEdges}
-::selection{background:#edb877;color:#142438}
-.hero{isolation:isolate;position:relative;overflow:hidden;height:min(56.25vw,100svh);min-height:clamp(590px,43vw,1000px);background:#4d496a}
-.scene,.hero:after{position:absolute;inset:0;height:100%;width:100%;z-index:-2;object-fit:cover;object-position:50% 36%;image-rendering:pixelated}
-#aurora{opacity:0;transition:opacity .45s ease}
-.hero[data-night] #aurora{opacity:1}
-.hero:after{content:"";z-index:-1;pointer-events:none;background:linear-gradient(#1116328a,transparent 21%,transparent 66%,#081b3121 74%,#081b31b3 88%,var(--night))}
-header,.by,nav,.moods,.moods button,.actions,.action,.meta,.tag,footer,.faq summary{display:flex;align-items:center}
-header{justify-content:space-between;padding:clamp(16px,1.7vw,32px) var(--edge);font-weight:600;text-shadow:0 1px 6px #12213e}
-.by{gap:13px;font-size:15px;letter-spacing:.08em;white-space:nowrap}.by img{width:clamp(40px,3.7vw,56px);height:auto;filter:drop-shadow(0 3px 0 #19173960)}
-nav{gap:clamp(23px,3vw,44px);font-size:15px}nav a:hover,footer a:hover{color:var(--gold)}
-.moods{background:#0b1836af;padding:4px;clip-path:var(--cut)}.moods button{gap:7px;justify-content:center;width:76px;height:34px;font-size:14px;color:#fff6e4;clip-path:var(--cut)}
-.moods button[aria-pressed=true]{color:#432939;background:#ffdd9a}.hero[data-night] .moods button[aria-pressed=true]{color:#072a38;background:#a3ecd9}
-.moods button[aria-pressed=false]:hover{background:#ffffff1e}
-.moods button:focus-visible,.action:focus-visible{outline:none;box-shadow:inset 0 0 0 3px white}
-.identity{position:absolute;top:14.4%;left:0;width:100%;text-align:center;pointer-events:none}
-h1{width:min(42.5vw,76svh,710px);margin:auto;filter:drop-shadow(0 4px 0 #29153338)}h1 img{width:100%;height:auto;image-rendering:pixelated}
-.motto{display:inline-flex;align-items:center;gap:1.25em;font-family:"Songti SC","SimSun",serif;color:#40263b;font-size:clamp(20px,1.78vw,31px);font-weight:700;letter-spacing:.19em;margin-top:clamp(10px,1vw,22px);text-shadow:0 1px 0 #ffe2c5b8}
-.motto:before,.motto:after{content:"";background:currentColor;width:10px;height:10px;clip-path:polygon(33% 0,67% 0,67% 33%,100% 33%,100% 67%,67% 67%,67% 100%,33% 100%,33% 67%,0 67%,0 33%,33% 33%)}
-.hero[data-night] .motto{color:#e4fffb;text-shadow:0 2px 3px #10284a}
-.dock{position:absolute;inset:auto 0 4.2%;text-align:center}
-.actions{justify-content:center;gap:14px}.action{gap:12px;justify-content:center;padding:0 27px;height:56px;clip-path:var(--cut);font-size:17px;font-weight:700;letter-spacing:.03em;position:relative}
-.action.go{color:#352838;background:linear-gradient(#fff7d7 0 3px,#ffe1a0 3px calc(100% - 5px),#c68c54 calc(100% - 5px));padding-bottom:3px}
-.action.go:hover{filter:brightness(1.08)}.action.go:active{transform:translateY(2px)}
-.action.wait{background:#60819a;color:#d4e2e9}
-.wait:before{content:"";clip-path:var(--cut);background:#112941;position:absolute;inset:2px;z-index:-1}
-.meta{justify-content:center;gap:14px;margin:16px 0 0;color:#f3f6f4;font-size:14px;text-shadow:0 1px 5px #021523;flex-wrap:wrap;line-height:1.5}
-.meta b{font-weight:600;color:var(--gold)}.meta i{width:4px;height:4px;background:#8daebf}
-.wrap{max-width:1220px;margin:auto;padding:0 var(--edge)}@media(min-width:1220px){.wrap{padding:0 64px}}
-#play{padding-block:clamp(72px,8vw,136px);display:grid;grid-template-columns:35fr 59fr;align-items:center;gap:6%}
-.tag{gap:10px;font-size:14px;font-weight:650;letter-spacing:.1em;color:var(--mint)}.tag svg{width:22px}
-h2{font-size:clamp(27px,2.65vw,40px);font-weight:750;letter-spacing:.035em;line-height:1.32;margin:12px 0 15px}
-.lead,.faq p{color:var(--hint);text-wrap:pretty}
-.selectors{display:grid;grid-template-columns:repeat(2,1fr);margin-top:28px;gap:8px}
-.pick{padding:12px 0;min-height:52px;clip-path:var(--cut);background:#153346;color:#ccdfeb;font-weight:600}
-.pick span{font:700 13px/1.5 Consolas,monospace;margin-right:10px;opacity:.78}
-.pick[aria-pressed=true]{background:#a6ead9;color:#0e3040}.pick[aria-pressed=false]:hover{background:#21475c}.pick:focus-visible{box-shadow:inset 0 0 0 3px var(--gold)}
-figure{min-width:0}.shot{display:grid;aspect-ratio:1.58;align-items:center;position:relative}
-.shot a{display:block;cursor:zoom-in}.shot img{max-height:100%;width:100%;height:auto;image-rendering:pixelated}
-.shot a[hidden]{display:none}figcaption{margin-top:16px;color:#d9e8ee;font-size:15px;text-align:center;text-wrap:balance}
-.faq{border-top:1px solid var(--rule);display:grid;grid-template-columns:35fr 59fr;gap:6%;padding-block:clamp(48px,6vw,94px)}
-.faq details{border-bottom:1px solid var(--rule)}summary{list-style:none;justify-content:space-between;padding:18px 0;gap:18px;font-size:17px;font-weight:600}
-summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--mint);font:24px/1 Consolas,monospace}details[open] summary:after{content:"−"}summary:hover{color:var(--gold)}.faq p{padding-bottom:21px}
-footer{justify-content:space-between;gap:10px;padding:24px 0 36px;border-top:1px solid var(--rule);color:#9eb9c9;font-size:14px}footer a{padding:8px 0}
-@media(max-width:980px){h1{width:min(56vw,485px)}.identity{top:17%}.motto{margin-top:10px}.hero{min-height:595px}.meta{gap:11px}#play,.faq{grid-template-columns:1fr;gap:28px;max-width:670px;margin:auto}.selectors{grid-template-columns:repeat(4,1fr)}.faq h2{margin-bottom:0}.faq{gap:12px}.shot{aspect-ratio:auto}.by{font-size:14px}}
-@media(max-width:700px){
-  .hero{height:clamp(565px,88svh,750px);min-height:0}
-  header{padding:16px 18px}.by{font-size:13px;letter-spacing:.02em;gap:8px}
-  nav a{display:none}.moods button{height:34px;width:63px;gap:4px;font-size:13px}.moods svg{width:15px}
-  .identity{top:17.5%}h1{width: min(83vw,405px)}.motto{font-size:clamp(17px,4.6vw,22px);letter-spacing:.13em;gap:.88em;line-height:1.35}
-  .scene{object-position:69% 50%}#aurora{object-position:38% 50%}
-  .hero:after{background:linear-gradient(#1016327a,transparent 22%,transparent 65%,#081b316b 75%,#091c2de3 92%,var(--night))}
-  .actions{gap:9px}.action{padding:0 15px;font-size:15px;height:51px;gap:8px}.action svg{width:17px}
-  .meta{font-size:13px;gap:5px 11px;margin-top:12px}.meta b{width:100%;order:1}.meta i:first-of-type{display:none}.dock{bottom:4%}
-  #play{padding-block:50px;gap:23px}.selectors{gap:6px;margin-top:20px}.pick{font-size:15px;min-height:44px;padding:10px 0}.pick span{display:none}
-  .faq{padding-block:40px}.faq p,.lead{font-size:15px}summary{font-size:16px}footer{font-size:13px}
+:root{--sea:#09283c;--deep:#061f32;--blue:#123c50;--foam:#9fe6d9;--sun:#ffcd75;--paper:#fff6df;--ink:#15384b;--tide:#c4dce1;--step:polygon(0 6px,6px 6px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 6px) calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 6px),0 calc(100% - 6px))}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+body{font:16px/1.85 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--sea);color:var(--paper);overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.24em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+img{display:block;width:100%;height:auto}
+.wrap{width:min(1160px,90%);margin-inline:auto}
+.top,nav,.authors,.actions,.end,.caption{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.top,.end,.caption{justify-content:space-between}
+.top{padding:18px 0;border-bottom:1px solid #366274}
+.authors{font-weight:700;gap:.65rem;letter-spacing:.05em}
+.authors img{width:40px;image-rendering:pixelated}
+nav{gap:clamp(14px,3vw,34px);font-size:15px;color:var(--tide)}
+nav a{text-decoration:none}
+nav a:hover,.direct a:hover,.end a:hover{color:var(--sun)}
+.hero,.row{display:grid;align-items:center;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(32px,5vw,74px)}
+.hero{padding-block:clamp(48px,6vw,94px)}
+.intro{max-width:460px}
+.kicker,.tag{font-size:14px;font-weight:700;letter-spacing:.11em;color:var(--foam)}
+.kicker::before,.tag::before{content:"";display:inline-block;width:8px;height:8px;margin:0 12px 2px 0;background:currentColor}
+h1{margin:17px 0 20px}
+.intro p:not(.kicker){color:var(--tide)}
+.intro .story{font-size:clamp(16px,1.4vw,19px);line-height:1.9;max-width:24em}
+.actions{margin:27px 0 12px;gap:12px}
+.button{display:inline-flex;justify-content:center;align-items:center;padding:10px 18px;min-height:50px;gap:10px;background:var(--sun);color:var(--deep);font-weight:800;text-decoration:none;clip-path:var(--step);box-shadow:inset 0 -4px #d99943}
+.button.alt{background:var(--blue);color:var(--foam);box-shadow:inset 0 -4px #184e5d}
+.button:hover,.button:focus-visible{background:var(--paper);color:var(--deep);box-shadow:inset 0 -4px var(--foam)}
+.requirements,.direct,.caption,.end{font-size:14px}
+.direct{margin-top:3px}
+.direct a{color:var(--foam);white-space:nowrap}
+.shot{position:relative;display:block;background:var(--paper);padding:6px;box-shadow:7px 7px 0 #031928}
+.shot::after{content:"";position:absolute;inset:auto -3px -3px auto;width:18px;height:18px;border-right:6px solid var(--sun);border-bottom:6px solid var(--sun)}
+.shot:hover,.shot:focus-visible{background:var(--sun)}
+.caption{color:var(--tide);margin-top:15px;gap:4px 12px}
+.caption strong{color:var(--sun)}
+.band{background:var(--paper);color:var(--ink);position:relative}
+.band::before{content:"";position:absolute;inset:-6px 0 auto;height:6px;background:repeating-linear-gradient(90deg,transparent 0 12px,var(--paper) 12px 24px)}
+.row{padding-block:clamp(42px,5.5vw,78px)}
+.reverse{grid-template-columns:minmax(0,6fr) minmax(0,4fr)}
+.reverse figure{order:-1}
+.band .tag,.band .caption strong{color:#116c6a}
+.band .caption{color:#496375}
+.band .shot{background:var(--ink);box-shadow:7px 7px 0 #e4cc9c}
+.band .shot:hover,.band .shot:focus-visible{background:#116c6a}
+h2{font-size:clamp(25px,2.6vw,38px);letter-spacing:.02em;line-height:1.36;text-wrap:balance}
+.copy h2{margin:10px 0 18px}
+.copy p+p,.answer p+p{margin-top:12px}
+.copy strong{color:var(--foam)}
+.band .copy strong{color:#0e6663}
+.copy p:not(.tag){max-width:33em}
+.guide{background:var(--deep);padding-block:clamp(44px,5.5vw,74px)}
+.help-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,84px)}
+.help-grid h2{margin:10px 0 12px}
+.help-grid aside p:last-child,.answer,.end{color:var(--tide)}
+details{border-top:1px solid #345265}
+details:last-child{border-bottom:1px solid #345265}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;cursor:pointer;color:var(--paper);font-size:17px;font-weight:700;padding:16px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--foam);font:700 21px/1.4 monospace}
+details[open] summary::after{content:"−"}
+summary:hover{color:var(--sun)}
+.answer{padding:0 8px 22px 0;font-size:15px}
+code{display:block;color:var(--foam);padding:10px 12px;background:var(--blue);font:14px/1.7 ui-monospace,monospace;user-select:all;overflow-wrap:anywhere}
+.end{padding:22px 0;gap:10px}
+[id]{scroll-margin-top:24px}
+@media(max-width:940px){
+  .hero,.row,.help-grid{grid-template-columns:1fr;gap:28px}
+  .wrap{max-width:730px}
+  .reverse figure{order:0}
+  .intro,.intro .story,.copy p:not(.tag){max-width:none}
+  h1{max-width:425px}
 }
-@media(max-width:370px){.by{gap:5px;font-size:12px}.by img{width:33px}.action{padding:0 12px;font-size:14px}.moods button{width:56px}.meta{font-size:12px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#aurora{transition:none}}
-#play{padding-bottom:clamp(44px,6vw,92px)}
-.shot{aspect-ratio:1.46}.shot img{image-rendering:auto}
-.action.wait:hover{color:var(--gold)}
-.memories{padding-block:clamp(48px,5.6vw,89px);border-top:1px solid var(--rule)}
-.memories h2{margin-bottom:32px}.prints{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px)}
-.prints a{display:block;cursor:zoom-in}.prints img{width:100%;height:auto;clip-path:var(--cut);box-shadow:0 2px 4px #0002}
-.prints h3{font-size:22px;letter-spacing:.08em;color:var(--gold);margin:17px 0 5px}
-.prints p{color:var(--hint);text-wrap:pretty}
-@media(max-width:980px){.memories{max-width:670px;margin:auto}.selectors{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:700px){.prints{grid-template-columns:1fr;gap:34px}.prints h3{font-size:20px}.prints p{font-size:15px}}
-.memento-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,2.6vw,42px)}
-@media(max-width:980px){.selectors{grid-template-columns:repeat(4,1fr)}.memento-grid{grid-template-columns:1fr}}
-@media(max-width:440px){.pick{font-size:14px}}
-
-#christmas111{display:grid;grid-template-columns:40fr 60fr;align-items:center;gap:clamp(20px,4vw,48px);padding-top:clamp(44px,6vw,86px)}
-#christmas111 .tag{color:#ffe3aa}#christmas111 .lead{margin:0 0 12px}
-#christmas111 img{width:100%;height:auto;image-rendering:pixelated;border-radius:8px}
-#christmas111 .winter-time{font-size:14px;color:var(--hint);margin-top:8px}
-#christmas111 .winter-time a{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
-@media(max-width:820px){#christmas111{grid-template-columns:1fr}}
-
-#race{display:grid;grid-template-columns:39fr 61fr;align-items:center;gap:clamp(24px,4vw,50px);padding:clamp(40px,6vw,82px) 0}
-#race strong{font-weight:600;color:var(--paper)}
-#race .lead+.lead{margin-top:12px}
-#race .hint{font-size:14px;color:var(--mint);margin-top:17px;text-wrap:balance}
-.race-choice{display:flex;gap:6px;justify-content:center;margin-top:14px}
-.race-choice button{clip-path:var(--cut);padding:8px 18px;font-size:15px;font-weight:600;color:#c5dbe8;background:#143448}
-.race-choice button[aria-pressed=true]{background:var(--gold);color:#342a39}
-.race-choice button:focus-visible{box-shadow:inset 0 0 0 3px white}
-.race-shot a{display:block;cursor:zoom-in}
-.race-shot a[hidden]{display:none}
-.race-shot img{width:100%;height:auto;clip-path:var(--cut)}
-.direct{font-size:14px;text-align:center;color:var(--hint);padding-top:16px}
-.direct a{display:inline-block;padding:6px 10px;color:var(--mint);text-underline-offset:4px;text-decoration:underline}
-#christmas111{padding-top:clamp(28px,4vw,54px);border-top:1px solid var(--rule)}
-@media(max-width:980px){#race{grid-template-columns:1fr;max-width:670px;margin:auto}nav>a[href="#memories"]{display:none}}
-@media(max-width:820px){nav>a[href="#shore"]{display:none}}
-@media(max-width:700px){#race{padding-top:32px}.race-choice button{padding:9px 15px}.direct a{padding-inline:6px}}
-#pond{display:grid;grid-template-columns:39fr 61fr;align-items:center;gap:clamp(24px,4vw,50px);padding:clamp(32px,5vw,64px) 0;border-bottom:1px solid var(--rule)}
-#pond a{display:block;cursor:zoom-in}
-#pond img{width:100%;height:auto;clip-path:var(--cut)}
-#pond .lead+.lead{margin-top:12px}
-#pond .hint{font-size:15px;color:var(--mint);margin-top:15px}
-@media(max-width:980px){#pond{grid-template-columns:1fr;max-width:670px;margin:auto}}
-.album122 img{height:auto;width:100%;border-radius:12px;image-rendering:pixelated}.album122{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;align-items:center}@media(max-width:700px){.album122{grid-template-columns:1fr;gap:1rem}}</style>
+@media(max-width:560px){
+  .top{gap:10px;padding:12px 0}
+  .authors img{width:32px}
+  nav{width:100%;justify-content:space-between;font-size:14px;gap:6px}
+  .hero,.row{padding-block:34px}
+  .actions{gap:8px;margin-top:21px}
+  .button{padding-inline:11px;font-size:15px;gap:6px}
+  .requirements,.direct,.caption{font-size:13px}
+  .shot{padding:4px;box-shadow:4px 4px 0 #031928}
+  .end{flex-direction:column;align-items:flex-start}
+}
+</style>
 </head>
 <body>
-<main>
-<section class="hero" id="top" aria-label="钓鱼的上班佬">
-<img class="scene" src="media/sunset.png" width="2560" height="1440" alt="桌面水族馆的落日码头，锦鲤跃出湖面" fetchpriority="high">
-<img class="scene" id="aurora" src="media/aurora.png" width="2560" height="1440" alt="极光下，锦鲤小满在木屋前的湖里游动" aria-hidden="true" fetchpriority="low">
-<header>
-<div class="by"><img width="48" height="48" src="media/brand.png" alt="">周黑鸭 × 蕉太狼</div>
-<nav aria-label="页面导航">
-<a href="#race">黑坑模式</a><a href="#play">实机画面</a><a href="#shore">鱼缸与来客</a><a href="#memories">纪念卡</a><a href="#help">安装说明</a>
-<div class="moods" role="group" aria-label="切换水族馆背景">
-<button type="button" aria-pressed="true" aria-label="落日码头"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M8 0h2v3H8zM8 15h2v3H8zM0 8h3v2H0zM15 8h3v2h-3zM2 2h2v2H2zM14 2h2v2h-2zM2 14h2v2H2zM14 14h2v2h-2zM7 5h4v1h1v1h1v4h-1v1h-1v1H7v-1H6v-1H5V7h1V6h1z"/></svg>日落</button>
-<button type="button" aria-pressed="false" aria-label="极光浮冰"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M7 1h2v2H7v5h1v2h2v1h5V9h2v3h-1v2h-2v2h-3v1H7v-1H5v-1H3v-2H2v-2H1V7h1V5h1V3h2V2h2zM13 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/></svg>极光</button>
-</div>
-</nav>
+<header class="wrap top" id="top">
+  <div class="authors"><img width="40" height="40" src="media/brand.png" alt="">周黑鸭 × 蕉太狼</div>
+  <nav aria-label="页面导航"><a href="#play">首次出海</a><a href="#fight">水下搏鱼</a><a href="#pond">桌面鱼缸</a><a href="#help">安装更新</a></nav>
 </header>
-<div class="identity"><h1><img width="1088" height="176" src="media/title.png" alt="钓鱼的上班佬"></h1><p class="motto">人间很忙，湖边很静</p></div>
-<div class="dock">
-<div class="actions">
-<a class="action go" href="https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish" rel="noreferrer">下载 Windows 版</a>
-<a class="action wait" href="https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github" rel="noreferrer">GitHub 备用</a>
-</div>
-<p class="meta"><b>v1.2.2 正式版</b><i></i><span>免费单机</span><i></i><span>无需内测码</span><i></i><span>Windows 10 / 11 64 位</span></p>
-</div>
-</section>
-<div class="wrap">
-<p class="direct">备用直下　<a href="https://cnb.cool/Mr.J/fish/-/releases/download/v1.2.2/DeskFishingGuy-x64.msi" rel="noreferrer">国内线路</a>　·　<a href="https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v1.2.2/DeskFishingGuy-x64.msi" rel="noreferrer">GitHub</a></p>
-<section class="album122" aria-label="新版本实拍"><div><p class="tag">v1.2.2 · 鱼缸留影</p><h2>给鱼缸拍张合照</h2><p class="lead">点「鱼缸 → 拍照」，等它们游到一起。拿到鱼蛋的口袋相机后，还能抓拍鱼儿歇脚的瞬间。喜欢就点「保存照片」。</p></div>
-<a href="media/camera122.png"><img src="media/camera122.png" alt="鱼缸留影" width="640" height="456"></a></section>
-<section class="album122" aria-label="造景与图鉴"><div><p class="tag">造景 · 可以修剪苦草了</p><a href="media/decor122.png"><img src="media/decor122.png" width="1168" height="796" loading="lazy" alt="养护水草"></a></div><div><p class="tag">图鉴 · 翻翻每条鱼的记录</p><a href="media/atlas122.png"><img src="media/atlas122.png" width="1168" height="796" loading="lazy" alt="翻开鲫鱼这一页"></a></div></section>
-<p class="hint">开发版实拍，联网后侧栏显示邮局。</p>
-<section id="pond" aria-labelledby="pond-title">
-<div><p class="tag">桌面鱼缸</p>
-<h2 id="pond-title">鱼躲哪儿去了？</h2>
-<p class="lead">在「桌面鱼缸」换上「小荷初晴」，看鱼钻到荷叶下乘凉。水底放一块沉木，给它留点躲藏的地方。</p>
-<p class="lead">在「鱼群设置」打开「觅食与戏水」，换上「富士春樱」等它追花瓣，或挑个雨天看它碰雨滴。</p>
-<p class="hint">信任达到 50 后，吃饱的鱼还会游过来跟你打招呼。</p></div>
-<a href="media/lotus121.png" target="_blank" rel="noopener"><img src="media/lotus121.png" width="1100" height="650" loading="lazy" alt="小荷初晴，锦鲤和同伴游过荷叶下的阴凉处"></a>
-</section>
-<section id="race" aria-labelledby="race-title">
-<div><p class="tag">出钓 · 黑坑模式</p>
-<h2 id="race-title">三分钟，能钓多少？</h2>
-<p class="lead">完成三尾教学后，在「出钓」右上角选<strong>「黑坑模式」</strong>。挑一卷线，看看三分钟里能钓多少。开着窗口比赛，桌面鱼缸里的鱼也会接着游。</p>
-<p class="lead">每天 3 局计分赛，取当天最高分。自由练习不限次数。成绩记在本机，赛后可以保存称重单，和朋友比一比。</p>
-<p class="lead">计分赛里钓到金标鱼并完赛，就能把金标奖杯摆进鱼缸。</p>
-<p class="hint">钓到鱼并完赛累计满 1、3、7 天，还能分别收下夜光浮漂、锦鲤风铃和钓场小屋。练习也算。</p></div>
-<div class="race-shot">
-<a href="media/race121.png" target="_blank" rel="noopener"><img src="media/race121.png" width="1088" height="612" loading="lazy" alt="夕阳钓场的黑坑模式，可选细线、中线或粗线"></a>
-<a href="media/practice121.png" target="_blank" rel="noopener" hidden><img src="media/practice121.png" width="1088" height="612" loading="lazy" alt="黑坑自由练习，移动鼠标让白针留在青色区"></a>
-<div class="race-choice" role="group" aria-label="切换黑坑模式画面"><button type="button" aria-pressed="true">夕阳钓场</button><button type="button" aria-pressed="false">练习遛鱼</button></div>
-</div></section>
-<section id="christmas111" aria-labelledby="winter-title">
-<div class="winter-copy"><p class="tag">限时活动 · 12.24 — 01.01</p>
-<h2 id="winter-title">圣诞有鱼</h2>
-<p class="lead">钓完三尾教学鱼，去湖畔或北境冰湖找戴小红帽的雪铃鳟。钓到第 1、3、5 尾，分别解锁「雪夜送礼人」套装、「平安铃」浮漂和迷你圣诞树。礼物自动收好，节后也能用。</p><p class="lead">打开「邮局」的「活动」，点「圣诞有鱼」拆礼物。鱼缸里的「平安夜」和「只看鱼」永久免费，用自己的壁纸也能养鱼。</p>
-<p class="winter-time">2026 年 12 月 24 日 18:00 至 2027 年 1 月 1 日结束（北京时间）</p>
-</div>
-<img src="media/christmas111.png" width="1280" height="720" alt="平安夜，戴小红帽的雪铃鳟从圣诞树下游过" loading="lazy">
-</section>
-<section id="play" aria-labelledby="start-title">
-<div>
-<div class="tag"><svg viewBox="0 0 22 22" height="22" aria-hidden="true"><path d="M10 0h2v5h-2zm0 14h2v3h-2zM0 16h7v2H0zm15 0h7v2h-7zM5 20h12v2H5z"/><path fill="#ff886a" d="M8 5h6v2h2v3H6V7h2z"/><path fill="#fff6dc" d="M6 10h10v2h-2v2H8v-2H6z"/></svg>实机画面</div>
-<h2 id="start-title">先钓上三尾鱼</h2>
-<p class="lead">把小窗放在桌面一角，等浮漂给你信号。第一次开钓，跟着提示钓三尾，慢慢找到手感。</p>
-<p class="lead" style="margin-top:12px">拖动右下角，就能调整菜单大小。在「邮局」可以只看未读，或按收信时间排序。</p>
-<div class="selectors" role="group" aria-label="选择实机画面">
-<button type="button" class="pick" aria-pressed="true" data-info="浮漂轻轻点两下，别急。等它沉进金环，再点一下提竿。"><span>01</span>看漂</button>
-<button type="button" class="pick" aria-pressed="false" data-info="鼠标就是竿尖。线紧了就靠近鱼，线松了就拉开一点，尽量让白线留在绿框里。"><span>02</span>遛鱼</button>
-<button type="button" class="pick" aria-pressed="false" data-info="打开「鱼缸」，点「选鱼」。挑一尾喜欢的鱼放进来，起个小名，摸摸它，再喂上一口。"><span>03</span>养鱼</button>
-<button type="button" class="pick" aria-pressed="false" data-info="在「出钓」右上角选择黑坑模式。想换个地方慢慢钓，就点左下方的「换钓场」。"><span>04</span>出钓</button>
-<button type="button" class="pick" aria-pressed="false" data-info="去北境冰湖找白斑狗鱼，河口码头找花鲈。想钓巨青？带上 12 级竿和 8.0 号线，去雾岭水库。"><span>05</span>换钓场</button>
-<button type="button" class="pick" aria-pressed="false" data-info="在「日常」的「本周目标」完成两项得周章。完成教学、累计钓到 8 尾后，点「本周钓场」，每周追钓两种鱼，钓齐得金印。"><span>06</span>盖章</button>
-<button type="button" class="pick" aria-pressed="false" data-info="在「本周钓场」点目标鱼旁的「去追钓」，看该去哪儿、用几号线。确认追钓，下一竿就去找它。"><span>07</span>追钓</button>
-<button type="button" class="pick" aria-pressed="false" data-info="去「鱼缸」的「花色册」看收藏挑战。想拿重量金标，就挑一条快达标的鱼去追钓。也可以慢慢找它的异色和典藏花纹。"><span>08</span>冲纪录</button>
-</div>
-</div>
-<figure>
-<div class="shot">
-<a href="media/cast.png" target="_blank" rel="noopener"><img loading="lazy" src="media/cast.png" alt="小窗里钓手坐在栈桥上，浮漂周围亮起金环" width="720" height="440"></a>
-<a href="media/fight.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/fight.png" alt="鼠标控竿，将鱼线张力保持在绿框内" width="1440" height="810"></a>
-<a href="media/tank121.png" target="_blank" rel="noopener" hidden><img src="media/tank121.png" width="720" height="491" loading="lazy" alt="鱼缸和底部的管理、造景、选鱼与桌面鱼缸入口"></a>
-<a href="media/home122.png" target="_blank" rel="noopener" hidden><img src="media/home122.png" width="720" height="491" loading="lazy" alt="出钓页的黑坑模式和换钓场入口，左侧可切换页面"></a>
-<a href="media/maps121.png" target="_blank" rel="noopener" hidden><img src="media/maps121.png" width="720" height="491" loading="lazy" alt="选择钓场，查看当地已钓鱼种和未解锁的水域"></a>
-<a href="media/week121.png" target="_blank" rel="noopener" hidden><img src="media/week121.png" width="720" height="491" loading="lazy" alt="日常里的本周钓场与本周目标，完成两项就能盖章"></a>
-<a href="media/chase.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/chase.png" alt="池沼公鱼的追钓方案，含北境冰湖、鱼线和预计遇见率" width="1168" height="796"></a>
-<a href="media/records.png" target="_blank" rel="noopener" hidden><img loading="lazy" src="media/records.png" alt="重量挑战对照每种鱼的个人最重和下一档目标" width="1168" height="796"></a>
-</div>
-<figcaption aria-live="polite">浮漂轻轻点两下，别急。等它沉进金环，再点一下提竿。</figcaption>
-</figure>
-</section>
-<section class="memories" id="shore" aria-labelledby="shore-title">
-<div class="tag"><svg viewBox="0 0 22 22" height="22" aria-hidden="true"><path d="M1 14h20l-3 4H4zM10 2h2v11h-2zM1 19h20v2H1z"/><path fill="#ffdd97" d="M13 3h2v2h2v2h2v2h2v3h-8zM9 5H7v2H5v2H3v3h6z"/></svg>鱼缸与来客</div>
-<h2 id="shore-title">等鱼咬钩的时候</h2>
-<p class="lead" style="margin:0 0 24px">摸鱼电台的 12 首曲子都能点播了。在「节日与新曲」里，能找到《铃儿响叮当》和《灯熄了，鱼还醒着》。</p>
-<div class="prints"><article><a href="media/stars.png" target="_blank" rel="noopener"><img src="media/stars.png" alt="鱼缸里的星月天宫和配套的镇湖纪录牌" loading="lazy" width="1168" height="796"></a><h3>在水底点一盏月亮灯</h3><p>打开「鱼缸」的「造景」，点「典藏」试摆星月天宫。喜欢再花游戏金币解锁。拖动摆件，试试把奖杯摆到水草前面。切换「全缸」或「桌面」，看看鱼游过时的样子。</p></article>
-<article><a href="media/visitors.png" target="_blank" rel="noopener"><img src="media/visitors.png" alt="来客簿中的阿力士、鱼蛋、蕉太狼和周黑鸭" loading="lazy" width="1168" height="796"></a><h3>听听过路钓友的故事</h3><p>小窗里有船靠近时，点船跟来客聊两句。没空就先钓鱼，等收竿了，再去「出钓」找他。想换个回答？到「来客簿」里翻翻。</p></article></div></section>
-<section class="memories" id="memories" aria-labelledby="card-title">
-<div class="tag"><svg viewBox="0 0 22 22" height="22" aria-hidden="true"><path fill="#ffdd97" d="M2 3h18v15H2zm2 2v11h14V5z" fill-rule="evenodd"/><path d="M5 14v-2h2v-2h2V8h2v2h2v2h2v2zM14 7h2v2h-2z"/></svg>实机纪念卡</div>
-<h2 id="card-title">留张照片，记下这趟鱼获</h2>
-<div class="prints memento-grid"><article><a href="media/companions.png" target="_blank" rel="noopener"><img src="media/companions.png" alt="雪狐陪着钓手坐在栈桥上，合影下方印着相伴时间和鱼获" loading="lazy" width="1520" height="1140"></a><h3>搭档合影</h3><p>一起出钓满 8 小时，或一起钓到 50 尾，就能去「装扮」的「搭档」页，打开「陪伴手记」拍张合影。</p></article>
-<article><a href="media/routes.png" target="_blank" rel="noopener"><img src="media/routes.png" alt="六处钓场的风景、印章与当地最重鱼获" loading="lazy" width="1520" height="1140"></a><h3>六水留印</h3><p>六处钓场各钓上来一尾，就能在钓场页保存这张图。每枚印章旁，都是你在当地钓到的最重一尾。</p></article>
-<article><a href="media/atlas.png" target="_blank" rel="noopener"><img src="media/atlas.png" alt="四十二种水族的完整像素图鉴与个人最重纪录" loading="lazy" width="1520" height="1140"></a><h3>百川入册</h3><p>收齐 42 种水族，就能从图鉴保存整张图。别忘了看看右下角，那里留着你的最重纪录。</p></article>
-</div></section>
-<section class="faq" id="help" aria-labelledby="help-title">
-<div><div class="tag"><svg height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M1 3h20v14h-9v2h4v2H6v-2h4v-2H1zm2 2v10h16V5z" fill-rule="evenodd"/><path fill="#ffdd97" d="M10 6h2v4h2V8h2v2h-2v2h-2v2h-2v-2H8v-2H6V8h2v2h2z"/></svg>安装说明</div>
-<h2 id="help-title">开钓之前</h2></div>
-<div>
-<details open><summary>内测钓到的鱼还在吗？</summary><p>先退出内测版，保留原存档。在原电脑上用同一个 Windows 用户首次打开正式版，游戏会把有效的内测进度另存为正式档。原存档和相册留在原处。如果出现多份进度，先核对等级、鱼获和金币。点进确认页，还能核对读过的来客故事和藏品数量。</p></details>
-<details><summary>会记录我的游玩吗？</summary><p>「设置 → 关于与反馈 → 游玩统计」默认关闭。自愿开启后按天发送随机编号、日期、版本、游玩与挂机时长及钓鱼、参赛、鱼缸互动次数，帮助我们了解回访情况。可随时关闭，已发送的记录会保留。该统计不含昵称、信件和存档。</p></details>
-<details><summary>核对安装包 · 62.3 MiB</summary><p>如果想确认下载的文件是否完整，可以比对安装包的 SHA256。</p><p><code style="overflow-wrap:anywhere">b288573bf6d1d180bb252a692536a991ecb174e4f55ea90d43656c55cd926b77</code></p></details>
-
-<details><summary>正式版以后怎么更新？</summary><p>从 v1.2.1 升级，请在「邮局 → 版本更新」检查更新，保留原安装包。更早的正式版可依次更新。找不到原安装包或打不开旧版时，先退出游戏，保留存档，下载本页完整安装包升级。</p></details>
-<details><summary>内测版怎么更新？</summary><p>内测结束页有「检查更新」时，先点一下。如果有补丁，点「下载补丁」，完成后点「打开文件夹」。退出游戏，再按提示安装。</p><p>旧版打不开、没找到更新，或找不到原安装包？点本页顶部的下载按钮，获取完整安装包。退出游戏，保留原文件和存档。看到「升级到正式版」时，选它就好。</p></details>
-<details><summary>从内测版过来，还要学一遍吗？</summary><p>要。第一次进入正式版，大家都会跟着提示钓三尾鱼。老钓友用原来的装备，三尾都算进鱼获。教学期间，剩余窝料和撒币效果会保留，第四竿接着用。</p></details>
-<details><summary>怎么安装？</summary><p>用 Windows 10 / 11 的 64 位电脑打开本页，下载安装包。双击运行，选好安装位置。安装时可以取消开机启动。游戏免费，不用输入内测码。</p><p>各入口提供同一份安装包，任选一个即可。主入口和 GitHub 备用按北京时间统计每日下载发放次数和渠道，直下链接不计入。</p></details>
-<details><summary>断网也能钓吗？</summary><p>钓鱼、养鱼、黑坑模式和保存进度都能离线进行。漂流瓶、收发信和检查更新需要联网，具体开放时间以游戏内通知为准。</p></details>
-</div>
-</section>
-<footer><span>周黑鸭 × 蕉太狼</span><a href="#top">回到湖面　↑</a></footer>
-</div>
+<main>
+  <section id="play" class="wrap hero" aria-labelledby="game">
+    <div class="intro">
+      <p class="kicker">v2.0.0 正式版　·　首次出海</p>
+      <h1 id="game"><img width="1088" height="176" src="media/title.png" alt="钓鱼的上班佬"></h1>
+      <p class="story">等消息时，在桌面一角守个漂。今天有空，就把小艇开出灯塔湾，看看海鸟在追什么。</p>
+      <div class="actions">
+        <a class="button" href="https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M8 1h2v8h2V7h2v3h-2v2h-2v2H8v-2H6v-2H4V7h2v2h2zM1 12h2v3h12v-3h2v5H1z"/></svg>下载 Windows 版</a>
+        <a class="button alt" href="https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github">GitHub 备用</a>
+      </div>
+      <p class="requirements">Windows 10 / 11 64 位　·　免费　·　79.04 MiB</p>
+      <p class="direct">直接下载安装包　<a href="https://cnb.cool/Mr.J/fish/-/releases/download/v2.0.0/DeskFishingGuy-x64.msi">CNB</a>　·　<a href="https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v2.0.0/DeskFishingGuy-x64.msi">GitHub</a></p>
+    </div>
+    <figure>
+      <a class="shot" href="media/sea200.png"><img src="media/sea200.png" fetchpriority="high" alt="海钓模式，开着小艇出海找鱼"></a>
+      <figcaption class="caption"><strong>01　开船找鱼</strong><span>出钓 → 海钓模式 → 登船出海</span></figcaption>
+    </figure>
+  </section>
+  <div class="band">
+    <section class="wrap row reverse" id="fight" aria-labelledby="bite">
+      <div class="copy">
+        <p class="tag">02　水下搏鱼</p>
+        <h2 id="bite">它碰了一下饵。<br>再等等。</h2>
+        <p>钓完三尾教学鱼，就能登船出海。碰上海鸟追着小鱼跑，松开油门，把饵抛到鱼群前头。</p>
+        <p>饵慢慢往下沉，能看见鱼凑过来试探。<strong>等它咬稳再提竿。</strong>大鱼往外冲时放线，等它掉头再收。</p>
+      </div>
+      <figure>
+        <a class="shot" href="media/fight200.png"><img loading="lazy" src="media/fight200.png" alt="海钓中与上钩的大鱼较劲"></a>
+        <figcaption class="caption"><strong>海钓实拍</strong><span>点画面看原图</span></figcaption>
+      </figure>
+    </section>
+  </div>
+  <section class="wrap row" id="pond" aria-labelledby="home">
+    <div class="copy" id="shore">
+      <p class="tag">03　桌面鱼缸</p>
+      <h2 id="home">把海鱼带回桌面</h2>
+      <p>每种能养的近海鱼，第一尾都会留在小屋。挑喜欢的放进海水缸，再到<strong>「鱼缸 → 桌面鱼缸 → 海水缸」</strong>打开「桌面展示」。</p>
+      <p>明天上班，抬头就能看见昨天亲手钓的鱼。</p>
+    </div>
+    <figure>
+      <a class="shot" href="media/tank200.png"><img loading="lazy" src="media/tank200.png" alt="海水缸里留养的海鱼"></a>
+      <figcaption class="caption"><strong>小屋里的新朋友</strong><span>点画面看原图</span></figcaption>
+    </figure>
+  </section>
+  <section class="guide" id="help" aria-labelledby="help-title">
+    <div class="wrap help-grid">
+      <aside>
+        <p class="tag">钓友问答</p>
+        <h2 id="help-title">安装与更新</h2>
+        <p>想提建议，或者钓到大鱼想炫耀一下？打开「邮局 → 给作者写信」，写给我们。</p>
+      </aside>
+      <div>
+        <details open><summary>第一次玩，怎么下载？</summary>
+          <div class="answer"><p>Windows 10 / 11 64 位，免费。首次安装请下载 <strong>DeskFishingGuy-x64.msi</strong>（79.04 MiB）。</p><p>双击安装包，按提示完成安装。第一次进游戏，先跟着引导钓三尾鱼。</p></div>
+        </details>
+        <details><summary>旧版怎么升级？</summary><div class="answer"><p>v1.2.2 玩家可在「邮局 → 版本更新」下载对应补丁。请保留原安装包。若无法使用补丁，可在更新页选择「下载完整包」。更早的正式版可依次更新。</p><p>安装版打不开时，请从托盘退出游戏，再运行本页的完整安装包。保留原安装目录和存档，更新成功后从开始菜单打开新版。如有安装冲突，请保留提示截图或诊断码。</p></div></details>
+        <details><summary>怎么核对安装包？</summary><div class="answer"><p>DeskFishingGuy-x64.msi　·　79.04 MiB</p><p>核对下载文件的 SHA-256</p><code>50b94af2b09b84bbff898431ddd69eafe6f1740a5a765c8ebd6544c16289bf16</code></div></details>
+        <details id="race"><summary>回到湖边还能玩什么？</summary>
+          <div class="answer" id="memories"><p>在「出钓」选「黑坑模式」，挑一卷线，看看三分钟能钓多少。赛后可以保存称重单，和朋友比一比。</p><p>想歇一歇，就给鱼缸添块沉木，等鱼群游到一起，点「鱼缸 → 拍照」留个影。</p></div>
+        </details>
+        <details><summary>可以离线玩吗？会记录什么？</summary><div class="answer"><p>钓鱼、养鱼和保存进度可以离线使用。信件、漂流瓶和检查更新需要网络。游玩统计需单独授权，包含随机编号、日期、版本、游玩与挂机时长及提竿、钓获、参赛和鱼缸互动次数，不含昵称、存档和信件。可在「设置 → 协议与隐私」停止分享，已发记录会保留，可通过邮局申请删除。</p></div></details>
+      </div>
+    </div>
+  </section>
 </main>
-<script>
-const raceButtons=[...document.querySelectorAll('.race-choice button')];
-const raceShots=[...document.querySelectorAll('.race-shot a')];
-raceButtons.forEach((button,index)=>button.addEventListener('click',()=>{
-  choose(raceButtons,index);raceShots.forEach((a,i)=>a.hidden=i!==index);
-}));
-const hero=document.querySelector('.hero');
-const moods=[...document.querySelectorAll('.moods button')];
-const picks=[...document.querySelectorAll('.pick')];
-const shots=[...document.querySelectorAll('.shot a')];
-function choose(group,index){group.forEach((node,n)=>node.setAttribute('aria-pressed',String(n===index)))}
-moods.forEach((btn,i)=>btn.addEventListener('click',()=>{
-  choose(moods,i);hero.toggleAttribute('data-night',i===1);
-  document.querySelectorAll('.scene').forEach((img,n)=>img.setAttribute('aria-hidden',String(n!==i)));
-}));
-picks.forEach((btn,i)=>btn.addEventListener('click',()=>{
-  choose(picks,i);shots.forEach((link,n)=>link.hidden=n!==i);
-  document.querySelector('figcaption').textContent=btn.dataset.info;
-}));
-document.querySelectorAll('a[href="#help"]').forEach(a=>a.addEventListener('click',()=>document.querySelector('#help details').open=true));
-</script>
+<footer class="wrap end"><p>人间很忙，湖边很静　·　周黑鸭 × 蕉太狼</p><a href="#top">回到下载区 ↑</a></footer>
 </body>
 </html>
