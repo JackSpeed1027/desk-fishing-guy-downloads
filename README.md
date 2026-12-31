@@ -6,9 +6,11 @@
 
 [**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用线路](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)　·　[看实机画面](https://jackspeed1027.github.io/desk-fishing-guy-downloads/#play)
 
-**v2.0.0 正式版**　·　Windows 10 / 11 64 位　·　免费　·　79.04 MiB
+**v2.0.1 正式版**　·　Windows 10 / 11 64 位　·　免费　·　94.40 MiB
 
-直接下载 [GitHub 安装包](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v2.0.0/DeskFishingGuy-x64.msi) 或 [CNB 安装包](https://cnb.cool/Mr.J/fish/-/releases/download/v2.0.0/DeskFishingGuy-x64.msi)
+**这次更新**　到「出钓 → 黑坑模式」用鼠标控竿，参加三分钟计分赛。看看全服日榜和周榜，给钓友点个赞。七首新配乐也来了，出海时听听看。
+
+直接下载 [GitHub 安装包](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v2.0.1/DeskFishingGuy-x64.msi) 或 [CNB 安装包](https://cnb.cool/Mr.J/fish/-/releases/download/v2.0.1/DeskFishingGuy-x64.msi)
 
 ## 2.0 · 首次出海
 
@@ -30,18 +32,18 @@
 
 ## 安装与更新
 
-Windows 10 / 11 64 位，免费。首次安装请下载 **DeskFishingGuy-x64.msi**（79.04 MiB）。
+Windows 10 / 11 64 位，免费。首次安装请下载 **DeskFishingGuy-x64.msi**（94.40 MiB）。
 
-v1.2.2 玩家可在「邮局 → 版本更新」下载对应补丁。请保留原安装包。若无法使用补丁，可在更新页选择「下载完整包」。更早的正式版可依次更新。
+v2.0.0 玩家可在「邮局 → 版本更新」下载对应补丁。请保留原安装包。若无法使用补丁，可在更新页选择「下载完整包」。更早的正式版可依次更新。
 
 安装版打不开时，请从托盘退出游戏，再运行本页的完整安装包。保留原安装目录和存档，更新成功后从开始菜单打开新版。如有安装冲突，请保留提示截图或诊断码。
 
 安装包 SHA-256
 
-`50b94af2b09b84bbff898431ddd69eafe6f1740a5a765c8ebd6544c16289bf16`
+`8c2e8d42936408164a97fbfd244027633f221ff7eb9589133580ec3bb6c6545a`
 
 ## 离线游玩与隐私
 
-钓鱼、养鱼和保存进度可以离线使用。信件、漂流瓶和检查更新需要网络。游玩统计需单独授权，包含随机编号、日期、版本、游玩与挂机时长及提竿、钓获、参赛和鱼缸互动次数，不含昵称、存档和信件。可在「设置 → 协议与隐私」停止分享，已发记录会保留，可通过邮局申请删除。
+钓鱼、养鱼和保存进度可以离线使用。信件、漂流瓶、全服榜、点赞和检查更新需要网络。参赛上榜后，其他玩家能看到你的昵称和成绩。游玩统计需单独授权，包含随机编号、日期、版本、游玩与挂机时长及提竿、钓获、参赛和鱼缸互动次数，不含昵称、存档和信件。可在「设置 → 协议与隐私」停止分享，已发记录会保留，可通过邮局申请删除。
 
 游戏反馈请打开「邮局 → 给作者写信」。遇到问题时，告诉我们当时在做什么，屏幕上出现了什么提示。
