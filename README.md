@@ -6,11 +6,11 @@
 
 [**下载 Windows 版**](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish)　·　[GitHub 备用线路](https://1334169525-5yks8jkigl.ap-guangzhou.tencentscf.com/fish/github)　·　[看实机画面](https://jackspeed1027.github.io/desk-fishing-guy-downloads/#play)
 
-**v2.0.2 正式版**　·　Windows 10 / 11 64 位　·　免费　·　94.43 MiB
+**v2.0.3 正式版**　·　Windows 10 / 11 64 位　·　免费　·　94.46 MiB
 
-**这次更新**　打开「设置 → 音乐音效 → 摸鱼电台」，七首新曲现在都能直接点播，原来的六首歌在「经典」里。静音和单曲循环都会保留。
+**这次更新，先护好你的鱼**　更新前先退出游戏，备份存档和相册。需要换盘，可以在安装界面点「更改位置」，记得保持原盘连接。桌面挂机也做了优化，暂停时少做不必要的刷新。
 
-直接下载 [GitHub 安装包](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v2.0.2/DeskFishingGuy-x64.msi) 或 [CNB 安装包](https://cnb.cool/Mr.J/fish/-/releases/download/v2.0.2/DeskFishingGuy-x64.msi)
+直接下载 [GitHub 安装包](https://github.com/JackSpeed1027/desk-fishing-guy-downloads/releases/download/v2.0.3/DeskFishingGuy-x64.msi) 或 [CNB 安装包](https://cnb.cool/Mr.J/fish/-/releases/download/v2.0.3/DeskFishingGuy-x64.msi)
 
 ## 2.0 · 首次出海
 
@@ -32,15 +32,17 @@
 
 ## 安装与更新
 
-Windows 10 / 11 64 位，免费。首次安装请下载 **DeskFishingGuy-x64.msi**（94.43 MiB）。
+Windows 10 / 11 64 位，免费。首次安装请下载 **DeskFishingGuy-x64.msi**（94.46 MiB）。
 
-v2.0.1 玩家可在「邮局 → 版本更新」下载对应补丁。请保留原安装包。若无法使用补丁，可在更新页选择「下载完整包」。更早的正式版可依次更新。
+v2.0.2 玩家可在「邮局 → 版本更新」查看对应补丁。补丁用不了，可以选择「下载完整包」。更新前先备份存档和相册，留好原安装包。
 
-安装版打不开时，请从托盘退出游戏，再运行本页的完整安装包。保留原安装目录和存档，更新成功后从开始菜单打开新版。如有安装冲突，请保留提示截图或诊断码。
+需要换盘时，在安装界面点「更改位置」，原盘先别拔。更新结束后，从安装完成页或开始菜单打开新版。遇到冲突时，请先保留原目录和诊断提示。
+
+主线路下载较慢时，可以用 GitHub 备用线路。
 
 安装包 SHA-256
 
-`ec18326803976e7b3a4abc6b5ba4ac0d1c7483883c807596ea779803ddacc820`
+`5f958de40bac1142e11590a53ee3ec889bd8791f2da224913d550b2af02d9f14`
 
 ## 离线游玩与隐私
 
